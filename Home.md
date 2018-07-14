@@ -2,7 +2,7 @@
 
 ## Why **facebook_digit_auth** gem?
 
-This gem is used once you are planning for facebook and twitter digits authentication together in same application so in case you just need to use same method with different parameters.
+This gem is used once you are planning for facebook, google and twitter digits authentication together in same application so in case you just need to use same method with different parameters.
 
 ## How to use **facebook_digit_auth**?
 
@@ -49,4 +49,7 @@ params1 => digits_header
    
 params2 => 'digit'
 
+params3 => google_access_token
+
+`ya29.GluUBFkxp2lf8QN...`
 
