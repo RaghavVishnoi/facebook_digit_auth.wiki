@@ -49,7 +49,11 @@ params1 => digits_header
    
 params2 => 'digit'
 
-params3 => gmail_access_token
+* **Google**
+
+params1 => gmail_access_token
 
 `ya29.GluUBFkxp2lf8QN...`
+
+params2 => 'google'
 
